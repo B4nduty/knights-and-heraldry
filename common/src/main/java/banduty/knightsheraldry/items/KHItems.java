@@ -368,7 +368,7 @@ public interface KHItems {
     );
     ArmorFamily BURGONET_FALLING_BUFFE = attachmentFamily(
             "burgonet_falling_buffe", 172,
-            (properties, ingredient) -> new KHHelmetAttachment(properties, true, ingredient),
+            (properties, ingredient) -> new KHBurgonetFallingBuffeHelmet(properties, true, ingredient),
             new ArmorVariant[]{ArmorVariant.PLAIN, ArmorVariant.DARK, ArmorVariant.GOLDEN}
     );
     ArmorFamily CLOSE_HELM = attachmentFamily(
