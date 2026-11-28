@@ -4,5 +4,20 @@
     "minecraft:husk",
     "minecraft:drowned",
     "minecraft:zombie_villager"
+  ],
+  "weight_rules": [
+    {
+      "mobs": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "minecraft:zombie_villager"
+      ],
+      "vehicles": [
+        "minecraft:zombie_horse",
+        "minecraft:skeleton_horse"
+      ],
+      "weight": 20
+    }
   ]
 }

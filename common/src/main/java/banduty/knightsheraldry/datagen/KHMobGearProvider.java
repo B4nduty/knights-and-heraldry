@@ -3,6 +3,7 @@ package banduty.knightsheraldry.datagen;
 import banduty.knightsheraldry.items.KHItems;
 import banduty.knightsheraldry.items.armor.ArmorFamily;
 import banduty.stoneycore.datagen.MobGearDataProvider;
+import banduty.stoneycore.mobgear.data.MobGearSpec;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
@@ -31,6 +32,10 @@ public class KHMobGearProvider extends MobGearDataProvider {
             EntityType.STRAY,
             EntityType.BOGGED
     );
+    private static final List<ResourceLocation> UNDEAD_HORSES = mobs(
+            EntityType.ZOMBIE_HORSE,
+            EntityType.SKELETON_HORSE
+    );
 
     public KHMobGearProvider(PackOutput packOutput) {
         super(packOutput);
@@ -41,6 +46,7 @@ public class KHMobGearProvider extends MobGearDataProvider {
         addWeapons();
         addBaseArmor();
         addAttachments();
+        addCavalry();
     }
 
     private void addWeapons() {
@@ -153,10 +159,7 @@ public class KHMobGearProvider extends MobGearDataProvider {
                 ArmorFamily.allFamilies(
                         KHItems.BRIGANDINE_SPAULDERS,
                         KHItems.BRIGANDINE,
-                        KHItems.PLACKART,
                         KHItems.TASSETS,
-                        KHItems.LONG_TASSETS,
-                        KHItems.GAUNTLET,
                         KHItems.BRIGANDINE_HARNESS
                 )
         );
@@ -202,6 +205,14 @@ public class KHMobGearProvider extends MobGearDataProvider {
         attachments(EquipmentSlot.CHEST, SKELETONS,
                 KHItems.LEATHER_GLOVES,
                 KHItems.CIVILIAN_SURCOAT, KHItems.GIORNEA
+        );
+    }
+
+    private void addCavalry() {
+        weapons(MobGearSpec.of(ZOMBIES).whenRiding(UNDEAD_HORSES, 20),
+                KHItems.ESTOC, KHItems.GILDED_ESTOC,
+                KHItems.ARMING_SWORD, KHItems.GILDED_ARMING_SWORD,
+                KHItems.WARDART, KHItems.GILDED_WARDART
         );
     }
 }
