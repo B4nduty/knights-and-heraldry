@@ -23,9 +23,9 @@ public class KnightsHeraldryNeoForgeDatagen {
         generator.addProvider(event.includeClient(), new ModModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeServer(), new ModRecipeProvider(packOutput, lookupProvider));
         generator.addProvider(event.includeServer(), new ModItemTagProvider(packOutput, lookupProvider, existingFileHelper));
-        generator.addProvider(event.includeServer(), new ModAttachmentDefinitionsProvider(packOutput));
-        generator.addProvider(event.includeServer(), new ModArmorDefinitionsProvider(packOutput));
-        generator.addProvider(event.includeServer(), new ModWeaponDefinitionsProvider(packOutput));
+        generator.addProvider(event.includeServer(), new KHAttachmentDefinitionsProvider(packOutput));
+        generator.addProvider(event.includeServer(), new KHArmorDefinitionsProvider(packOutput));
+        generator.addProvider(event.includeServer(), new KHWeaponDefinitionsProvider(packOutput));
         generator.addProvider(event.includeServer(), new KHMobGearProvider(packOutput));
     }
 }

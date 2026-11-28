@@ -9,8 +9,8 @@
         "level_2": 3.0
       },
       "PIERCING": {
-        "level_0": 4.0,
-        "level_1": 6.0,
+        "level_0": 5.0,
+        "level_1": 7.5,
         "level_2": 2.0
       },
       "SLASHING": {
@@ -19,12 +19,17 @@
         "level_2": 5.0
       }
     },
+    "deflectChance": {
+      "BLUDGEONING": -0.25,
+      "PIERCING": -0.05,
+      "SLASHING": -0.1
+    },
     "parryWindow": 7,
     "piercingAnimation": [
       2
     ],
     "radius": {
-      "level_0": 1.75,
+      "level_0": 2.75,
       "level_1": 3.75,
       "level_2": 4.5
     }

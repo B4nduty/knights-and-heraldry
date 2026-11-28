@@ -3,10 +3,7 @@
     "minecraft:zombie",
     "minecraft:husk",
     "minecraft:drowned",
-    "minecraft:zombie_villager",
-    "minecraft:skeleton",
-    "minecraft:stray",
-    "minecraft:bogged"
+    "minecraft:zombie_villager"
   ],
   "slot": "head"
 }

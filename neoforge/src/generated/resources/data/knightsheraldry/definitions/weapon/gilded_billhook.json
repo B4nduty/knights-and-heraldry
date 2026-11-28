@@ -16,6 +16,9 @@
         "level_3": 2.5
       }
     },
+    "deflectChance": {
+      "PIERCING": -0.25
+    },
     "parryWindow": 7,
     "piercingAnimation": [
       2

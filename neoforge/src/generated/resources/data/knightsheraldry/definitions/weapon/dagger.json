@@ -11,6 +11,10 @@
         "level_1": 3.0
       }
     },
+    "deflectChance": {
+      "PIERCING": -0.5,
+      "SLASHING": -0.5
+    },
     "piercingAnimation": [
       3
     ],

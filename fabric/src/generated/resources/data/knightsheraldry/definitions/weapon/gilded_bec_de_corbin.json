@@ -15,6 +15,11 @@
         "level_3": 2.5
       }
     },
+    "deflectChance": {
+      "BLUDGEONING": -0.25,
+      "PIERCING": -0.05,
+      "SLASHING": -0.1
+    },
     "parryWindow": 7,
     "piercingAnimation": [],
     "radius": {

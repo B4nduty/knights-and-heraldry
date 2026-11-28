@@ -7,8 +7,8 @@ import net.minecraft.world.item.Item;
 
 import java.util.function.Supplier;
 
-public class ModArmorDefinitionsProvider extends DefinitionsProvider.Armor {
-    public ModArmorDefinitionsProvider(PackOutput output) {
+public class KHArmorDefinitionsProvider extends DefinitionsProvider.Armor {
+    public KHArmorDefinitionsProvider(PackOutput output) {
         super(output);
     }
 

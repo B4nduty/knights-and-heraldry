@@ -18,28 +18,16 @@ import net.minecraft.world.item.component.ItemAttributeModifiers;
 
 import java.util.Map;
 
-/**
- * Weapons in the {@code knightsheraldry:versatile} tag (estoc, bastard sword) can be switched between a
- * one-handed and a two-handed grip, stored per stack in {@link KHDataComponents#TWO_HANDED_GRIP}.
- * <p>
- * In the two-handed grip:
- * <ul>
- *     <li>Better Combat uses {@code weapon_attributes/<item>_two_handed.json} (see {@code WeaponRegistryMixin}).</li>
- *     <li>If a StoneyCore definition {@code definitions/weapon/<item>_two_handed.json} exists, the stack uses it for
- *     damage and reach through StoneyCore's {@code weapon_definition} component.</li>
- *     <li>Weapons listed in {@link #TWO_HANDED_ATTACK_SPEED} get that attack speed.</li>
- * </ul>
- */
 public final class GripUtil {
     private GripUtil() {}
 
-    /** Item#BASE_ATTACK_SPEED_ID, which is protected. */
     private static final ResourceLocation BASE_ATTACK_SPEED_ID = ResourceLocation.withDefaultNamespace("base_attack_speed");
 
-    /** Attack speed modifier (added to the base 4.0) while held two-handed. */
     private static final Map<ResourceLocation, Double> TWO_HANDED_ATTACK_SPEED = Map.of(
-            ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, "bastard_sword"), -2.475,
-            ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, "gilded_bastard_sword"), -2.475
+            ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, "bastard_sword"), -2.6,
+            ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, "gilded_bastard_sword"), -2.6,
+            ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, "estoc"), -2.55,
+            ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, "gilded_estoc"), -2.55
     );
 
     public static boolean isVersatile(ItemStack stack) {
@@ -50,13 +38,11 @@ public final class GripUtil {
         return isVersatile(stack) && Boolean.TRUE.equals(stack.get(KHDataComponents.TWO_HANDED_GRIP.get()));
     }
 
-    /** Id of an item's two-handed variant files, e.g. {@code knightsheraldry:bastard_sword_two_handed}. */
     public static ResourceLocation twoHandedId(Item item) {
         ResourceLocation key = BuiltInRegistries.ITEM.getKey(item);
         return ResourceLocation.fromNamespaceAndPath(key.getNamespace(), key.getPath() + "_two_handed");
     }
 
-    /** Server-side: switches the grip of the versatile weapon in the player's main hand. */
     public static void toggle(ServerPlayer player) {
         ItemStack stack = player.getMainHandItem();
         if (!isVersatile(stack)) return;
@@ -100,10 +86,6 @@ public final class GripUtil {
         return null;
     }
 
-    /**
-     * Replaces the base attack speed modifier in place, keeping the other modifiers and their order. Setting the
-     * item's default speed back yields the item's default component, which then drops out of the stack's patch.
-     */
     private static void setAttackSpeed(ItemStack stack, double amount) {
         ItemAttributeModifiers current = stack.getOrDefault(DataComponents.ATTRIBUTE_MODIFIERS, ItemAttributeModifiers.EMPTY);
         ItemAttributeModifiers updated = new ItemAttributeModifiers(current.modifiers().stream()

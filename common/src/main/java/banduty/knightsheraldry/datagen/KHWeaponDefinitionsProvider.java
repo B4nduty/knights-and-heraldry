@@ -11,8 +11,8 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.UseAnim;
 
-public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
-    public ModWeaponDefinitionsProvider(PackOutput output) {
+public class KHWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
+    public KHWeaponDefinitionsProvider(PackOutput output) {
         super(output);
     }
 
@@ -27,6 +27,8 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(1.8, 2.0)
                                 .anim(3)
                                 .pierceAnim(3)
+                                .slashingDeflect(-0.5)
+                                .piercingDeflect(-0.5)
                 ).build(),
                 KHItems.DAGGER.get(), KHItems.GILDED_DAGGER.get()
         );
@@ -36,6 +38,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .bludgeoningDamage()
                                 .piercingDamage(4.0f, 6.0f)
                                 .levelRadii(1.2, 2.0)
+                                .piercingDeflect(-0.5)
 
                 ).build(),
                 KHItems.STILETTO.get(), KHItems.GILDED_STILETTO.get()
@@ -62,6 +65,19 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                 ).build(),
                 KHItems.ESTOC.get(), KHItems.GILDED_ESTOC.get()
         );
+        var estocTwoHanded = Builder.create().melee(
+                MeleeBuilder.create()
+                        .slashingDamage()
+                        .bludgeoningDamage()
+                        .piercingDamage(6.0f, 10.0f)
+                        .levelRadii(3.5, 6.0)
+                        .slashingDeflect(-0.1)
+                        .bludgeoningDeflect(-0.25)
+                        .piercingDeflect(-0.05)
+
+        ).build();
+        consumer.accept(GripUtil.twoHandedId(KHItems.ESTOC.get()), estocTwoHanded);
+        consumer.accept(GripUtil.twoHandedId(KHItems.GILDED_ESTOC.get()), estocTwoHanded);
         consumer.accept(Builder.create().melee(
                         MeleeBuilder.create()
                                 .slashingDamage(5.0f, 8.0f, 4.0f)
@@ -79,7 +95,6 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
         );
         consumer.accept(Builder.create().melee(
                         MeleeBuilder.create()
-                                // One-handed stance: arming sword damage with a bit more reach
                                 .slashingDamage(5.5f, 8.5f, 4.0f)
                                 .bludgeoningDamage(4.0f, 7.0f, 3.0f)
                                 .piercingDamage(4.0f, 7.0f, 3.0f)
@@ -92,18 +107,19 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                 ).build(),
                 KHItems.BASTARD_SWORD.get(), KHItems.GILDED_BASTARD_SWORD.get()
         );
-        // Two-handed grip: close to the longsword with slightly shorter reach. Not an item: GripUtil applies it to
-        // the held stack through StoneyCore's weapon_definition component.
         var bastardSwordTwoHanded = Builder.create().melee(
                         MeleeBuilder.create()
                                 .slashingDamage(6.5f, 10.5f, 5.0f)
                                 .bludgeoningDamage(5.0f, 7.5f, 3.0f)
-                                .piercingDamage(4.0f, 6.0f, 2.0f)
-                                .levelRadii(1.75, 3.75, 4.5)
+                                .piercingDamage(5.0f, 7.5f, 2.0f)
+                                .levelRadii(2.75, 3.75, 4.5)
                                 .anim(3)
                                 .pierceAnim(2)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.1)
+                                .bludgeoningDeflect(-0.25)
+                                .piercingDeflect(-0.05)
 
                 ).build();
         consumer.accept(GripUtil.twoHandedId(KHItems.BASTARD_SWORD.get()), bastardSwordTwoHanded);
@@ -166,6 +182,9 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .pierceAnim(2)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.1)
+                                .bludgeoningDeflect(-0.25)
+                                .piercingDeflect(-0.05)
 
                 ).build(),
                 KHItems.LONGSWORD.get(), KHItems.V_LONGSWORD.get(), KHItems.GILDED_LONGSWORD.get(), KHItems.GILDED_V_LONGSWORD.get()
@@ -190,6 +209,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(3.0, 5.0, 5.5, 6.0)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .piercingDeflect(-0.25)
 
                 ).build(),
                 KHItems.PITCHFORK.get(), KHItems.GILDED_PITCHFORK.get()
@@ -202,6 +222,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(4.0, 4.5, 6.0, 7.5)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .piercingDeflect(-0.25)
 
                 ).build(),
                 KHItems.SPEAR.get(), KHItems.GILDED_SPEAR.get()
@@ -214,6 +235,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(5.5, 7.5, 8.0, 8.5)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .piercingDeflect(-0.25)
 
                 ).build(),
                 KHItems.PIKE.get(), KHItems.GILDED_PIKE.get()
@@ -228,6 +250,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .pierceAnim(2)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .piercingDeflect(-0.25)
 
                 ).build(),
                 KHItems.BILLHOOK.get(), KHItems.GILDED_BILLHOOK.get()
@@ -242,6 +265,8 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .pierceAnim(1, 2)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.25)
+                                .piercingDeflect(-0.1)
 
                 ).build(),
                 KHItems.GLAIVE.get(), KHItems.CURVED_GLAIVE.get(), KHItems.GILDED_GLAIVE.get(), KHItems.GILDED_CURVED_GLAIVE.get()
@@ -256,6 +281,9 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .pierceAnim(2)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.1)
+                                .bludgeoningDeflect(-0.25)
+                                .piercingDeflect(-0.05)
 
                 ).build(),
                 KHItems.HALBERD.get(), KHItems.GILDED_HALBERD.get()
@@ -270,6 +298,9 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .pierceAnim(2)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.1)
+                                .bludgeoningDeflect(-0.25)
+                                .piercingDeflect(-0.05)
 
                 ).build(),
                 KHItems.POLEAXE.get(), KHItems.GILDED_POLEAXE.get()
@@ -282,6 +313,9 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(3.0, 4.0, 5.5, 6.0)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.1)
+                                .bludgeoningDeflect(-0.25)
+                                .piercingDeflect(-0.05)
 
                 ).build(),
                 KHItems.POLEHAMMER.get(), KHItems.BEC_DE_CORBIN.get(), KHItems.GILDED_POLEHAMMER.get(), KHItems.GILDED_BEC_DE_CORBIN.get()
@@ -294,6 +328,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(2.5, 3.0, 5.5, 6.0)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .bludgeoningDeflect(-0.5)
 
                 ).build(),
                 KHItems.MORNING_STAR.get(), KHItems.GILDED_MORNING_STAR.get()
@@ -306,6 +341,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .levelRadii(2.5, 3.0, 5.5, 6.0)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.5)
 
                 ).build(),
                 KHItems.BARDICHE.get(), KHItems.GILDED_BARDICHE.get()
@@ -321,6 +357,8 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .knockback(0.3)
                                 .blockCooldown(100)
                                 .parryWindow(7)
+                                .slashingDeflect(-0.25)
+                                .piercingDeflect(-0.1)
 
                 ).build(),
                 KHItems.GREATSWORD.get(), KHItems.CLAYMORE.get(), KHItems.FLAMBERGE.get(), KHItems.ZWEIHANDER.get(),
@@ -332,6 +370,7 @@ public class ModWeaponDefinitionsProvider extends DefinitionsProvider.Weapon {
                                 .bludgeoningDamage()
                                 .piercingDamage(0.0f, 6.0f, 5.0f)
                                 .levelRadii(3.5, 4.5, 5.0)
+                                .piercingDeflect(-0.25)
 
                 ).build(),
                 KHItems.WARDART.get(), KHItems.GILDED_WARDART.get()

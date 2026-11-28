@@ -15,8 +15,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
 
-public class ModAttachmentDefinitionsProvider extends DefinitionsProvider.ArmorAttachment {
-    public ModAttachmentDefinitionsProvider(PackOutput output) {
+public class KHAttachmentDefinitionsProvider extends DefinitionsProvider.ArmorAttachment {
+    public KHAttachmentDefinitionsProvider(PackOutput output) {
         super(output);
     }
 

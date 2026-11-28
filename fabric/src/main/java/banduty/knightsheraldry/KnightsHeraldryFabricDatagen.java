@@ -13,9 +13,9 @@ public class KnightsHeraldryFabricDatagen implements DataGeneratorEntrypoint {
         pack.addProvider(ModRecipeProvider::new);
         pack.addProvider(ModItemTagProvider::new);
         pack.addProvider(ModModelProvider::new);
-        pack.addProvider((FabricDataGenerator.Pack.Factory<ModAttachmentDefinitionsProvider>) ModAttachmentDefinitionsProvider::new);
-        pack.addProvider((FabricDataGenerator.Pack.Factory<ModArmorDefinitionsProvider>) ModArmorDefinitionsProvider::new);
-        pack.addProvider((FabricDataGenerator.Pack.Factory<ModWeaponDefinitionsProvider>) ModWeaponDefinitionsProvider::new);
+        pack.addProvider((FabricDataGenerator.Pack.Factory<KHAttachmentDefinitionsProvider>) KHAttachmentDefinitionsProvider::new);
+        pack.addProvider((FabricDataGenerator.Pack.Factory<KHArmorDefinitionsProvider>) KHArmorDefinitionsProvider::new);
+        pack.addProvider((FabricDataGenerator.Pack.Factory<KHWeaponDefinitionsProvider>) KHWeaponDefinitionsProvider::new);
         pack.addProvider((FabricDataGenerator.Pack.Factory<MobGearDataProvider>) KHMobGearProvider::new);
     }
 }

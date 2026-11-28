@@ -82,7 +82,7 @@ public class KHMobGearProvider extends MobGearDataProvider {
     }
 
     private void addAttachments() {
-        attachments(EquipmentSlot.HEAD, ZOMBIES_SKELETONS,
+        attachments(EquipmentSlot.HEAD, ZOMBIES,
                 ArmorFamily.allFamilies(
                         KHItems.BARBUTE,
                         KHItems.BASCINET,
@@ -119,6 +119,19 @@ public class KHMobGearProvider extends MobGearDataProvider {
                 )
         );
 
+        attachments(EquipmentSlot.HEAD, SKELETONS,
+                ArmorFamily.allFamilies(
+                        KHItems.BARBUTE,
+                        KHItems.BASCINET,
+                        KHItems.KETTLE_HELM,
+                        KHItems.NASAL_HELM,
+                        KHItems.VIKING_HELM,
+                        KHItems.BURGONET,
+                        KHItems.VISORLESS_SALLET,
+                        KHItems.MORION
+                )
+        );
+
         attachments(EquipmentSlot.CHEST, ZOMBIES,
                 ArmorFamily.allFamilies(
                         KHItems.MAIL_SPAULDERS,
@@ -148,7 +161,7 @@ public class KHMobGearProvider extends MobGearDataProvider {
                 )
         );
 
-        attachments(EquipmentSlot.CHEST, ZOMBIES_SKELETONS,
+        attachments(EquipmentSlot.CHEST, SKELETONS,
                 KHItems.AVENTAIL,
                 KHItems.CLOAK, KHItems.TORN_CLOAK
         );
@@ -173,19 +186,22 @@ public class KHMobGearProvider extends MobGearDataProvider {
                 )
         );
 
-        attachments(EquipmentSlot.HEAD, ZOMBIES_SKELETONS,
-                KHItems.HOOD, KHItems.TORN_HOOD, KHItems.JESTER_HOOD,
+        attachments(EquipmentSlot.HEAD, SKELETONS,
+                KHItems.HOOD, KHItems.TORN_HOOD, KHItems.JESTER_HOOD
+        );
+
+        attachments(EquipmentSlot.HEAD, ZOMBIES,
                 KHItems.CHAPERON, KHItems.GILDED_CHAPERON
         );
 
         attachments(EquipmentSlot.CHEST, ZOMBIES,
                 KHItems.MAIL_GLOVES,
-                KHItems.SURCOAT, KHItems.SURCOAT_SLEEVELESS, KHItems.CIVILIAN_SURCOAT, KHItems.GIORNEA
+                KHItems.SURCOAT, KHItems.SURCOAT_SLEEVELESS
         );
 
         attachments(EquipmentSlot.CHEST, SKELETONS,
                 KHItems.LEATHER_GLOVES,
-                KHItems.SURCOAT, KHItems.SURCOAT_SLEEVELESS, KHItems.CIVILIAN_SURCOAT, KHItems.GIORNEA
+                KHItems.CIVILIAN_SURCOAT, KHItems.GIORNEA
         );
     }
 }

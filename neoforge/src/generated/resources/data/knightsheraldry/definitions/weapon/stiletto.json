@@ -6,6 +6,9 @@
         "level_1": 6.0
       }
     },
+    "deflectChance": {
+      "PIERCING": -0.5
+    },
     "piercingAnimation": [],
     "radius": {
       "level_0": 1.2,
