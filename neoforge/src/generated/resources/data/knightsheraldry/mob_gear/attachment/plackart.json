@@ -1,10 +1,8 @@
 {
   "mobs": [
-    "minecraft:zombie",
-    "minecraft:husk",
-    "minecraft:drowned",
-    "minecraft:zombie_villager",
-    "minecraft:zombified_piglin"
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:bogged"
   ],
   "slot": "chest"
 }

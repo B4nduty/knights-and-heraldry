@@ -1,6 +1,9 @@
 {
   "armor": 1.5,
-  "deflectChance": 0.01,
+  "deflectChance": {
+    "BLUDGEONING": 0.03,
+    "SLASHING": 0.01
+  },
   "toughness": 1.5,
   "weight": 1.1
 }

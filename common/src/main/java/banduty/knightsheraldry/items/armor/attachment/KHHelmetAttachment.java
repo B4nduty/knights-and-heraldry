@@ -105,8 +105,8 @@ public class KHHelmetAttachment extends Item
     }
 
     @Override
-    public boolean canEquip(ItemStack underArmorStack, Player player, ItemStack attachmentStack) {
+    public boolean canEquip(ItemStack underArmorStack, LivingEntity livingEntity, ItemStack attachmentStack) {
         if (!isFinished(attachmentStack)) return false;
-        return ArmorAttachment.super.canEquip(underArmorStack, player, attachmentStack);
+        return ArmorAttachment.super.canEquip(underArmorStack, livingEntity, attachmentStack);
     }
 }

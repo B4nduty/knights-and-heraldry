@@ -86,12 +86,12 @@ public class KHHood extends ArmorItem implements ArmorAttachment, ArmorAttachmen
     }
 
     @Override
-    public boolean canEquip(ItemStack underArmorStack, Player player, ItemStack attachmentStack) {
+    public boolean canEquip(ItemStack underArmorStack, LivingEntity livingEntity, ItemStack attachmentStack) {
         // A hood goes over a bare coif or a helmet, but not over a chaperon or jester hood
         for (ItemStack existing : SCUnderArmor.getArmorAttachments(underArmorStack)) {
             if (existing.getItem() instanceof KHChaperon || existing.getItem() instanceof KHCloak) return false;
         }
-        return ArmorAttachment.super.canEquip(underArmorStack, player, attachmentStack);
+        return ArmorAttachment.super.canEquip(underArmorStack, livingEntity, attachmentStack);
     }
 
     @Override

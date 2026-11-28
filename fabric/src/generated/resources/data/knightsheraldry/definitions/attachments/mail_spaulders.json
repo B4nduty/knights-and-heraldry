@@ -1,7 +1,5 @@
 {
   "deflectChance": {
-    "BLUDGEONING": 0.0,
-    "PIERCING": 0.0,
     "SLASHING": 0.01
   },
   "toughness": 1.0,

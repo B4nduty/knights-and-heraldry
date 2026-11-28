@@ -3,8 +3,7 @@
     "minecraft:zombie",
     "minecraft:husk",
     "minecraft:drowned",
-    "minecraft:zombie_villager",
-    "minecraft:zombified_piglin"
+    "minecraft:zombie_villager"
   ],
   "slot": "chest"
 }

@@ -59,7 +59,7 @@ public class ModAttachmentDefinitionsProvider extends DefinitionsProvider.ArmorA
 
         addFamily(map, KHItems.PLATE_SPAULDERS, new ArmorStats(1.5, 2.0, 2.0, 0, true, 0.02, 0.01, 0.0));
 
-        addFamily(map, KHItems.PAULDRONS, new ArmorStats(2.0, 3.0, 4.0, 0, true, 0.04, 0.02, 0));
+        addFamily(map, KHItems.PAULDRONS, new ArmorStats(2.0, 3.0, 4.0, 0, true, 0.04, 0.02, 0.01));
 
         return map;
     }
@@ -68,91 +68,91 @@ public class ModAttachmentDefinitionsProvider extends DefinitionsProvider.ArmorA
         Map<Supplier<Item>, ArmorStats> map = new HashMap<>();
         addFamily(map, KHItems.BRIGANDINE, new ArmorStats(1.0, 3.0, 6.0, 0, false, 0.0, 0.1, 0.0));
 
-        addFamily(map, KHItems.PLATE_CUIRASS, new ArmorStats(2.0, 3.0, 8.0, 0, true, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.PLATE_CUIRASS, new ArmorStats(2.0, 3.0, 8.0, 0, true, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.MAXIMILLIAN_CUIRASS, new ArmorStats(2.0, 3.0, 8.0, 0, true, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.MAXIMILLIAN_CUIRASS, new ArmorStats(2.0, 3.0, 8.0, 0, true, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.XIIII_PLATE_CUIRASS, new ArmorStats(2.0, 3.0, 8.0, 0, true, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.XIIII_PLATE_CUIRASS, new ArmorStats(2.0, 3.0, 8.0, 0, true, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.XIIII_PLATE_BREASTPLATE, new ArmorStats(1.0, 3.0, 7.5, 0, true, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.XIIII_PLATE_BREASTPLATE, new ArmorStats(1.0, 3.0, 7.5, 0, true, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.PLACKART, new ArmorStats(0.5, 0.5, 2.0, 0, true, 0.04, 0.02, 0.0));
+        addFamily(map, KHItems.PLACKART, new ArmorStats(0.5, 0.5, 2.0, 0, true, 0.04, 0.02, 0.01));
 
         addFamily(map, KHItems.TASSETS, new ArmorStats(1.0, 1.0, 0.5, 0, true, 0.02, 0.01, 0.0));
 
-        addFamily(map, KHItems.LONG_TASSETS, new ArmorStats(2.0, 1.0, 6.0, 0, true, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.LONG_TASSETS, new ArmorStats(2.0, 1.0, 6.0, 0, true, 0.15, 0.04, 0.02));
         return map;
     }
 
     private static Map<Supplier<Item>, ArmorStats> createHelmetMap() {
         Map<Supplier<Item>, ArmorStats> map = new HashMap<>();
         // First tier helmets
-        addFamily(map, KHItems.BARBUTE, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.BARBUTE, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.BASCINET, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.BASCINET, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.KETTLE_HELM, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.KETTLE_HELM, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.NASAL_HELM, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.NASAL_HELM, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.BURGONET, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.BURGONET, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.VIKING_HELM, new ArmorStats(1.0, 1.0, 2.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.VIKING_HELM, new ArmorStats(1.0, 1.0, 2.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.VISORLESS_SALLET, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.VISORLESS_SALLET, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
-        addFamily(map, KHItems.MORION, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.0));
+        addFamily(map, KHItems.MORION, new ArmorStats(1.0, 1.0, 2.0, 0, false, 0.05, 0.02, 0.01));
 
         // Second tier helmets
-        addFamily(map, KHItems.ARMET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.ARMET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.VISORED_BARBUTE, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.VISORED_BARBUTE, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.CLOSE_HELM, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.CLOSE_HELM, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.ARMET_2, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.ARMET_2, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.SALLET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.SALLET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.BURGONET_FALLING_BUFFE, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.BURGONET_FALLING_BUFFE, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.HOUNDSKULL, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_RIGHT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.HOUNDSKULL, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_RIGHT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.CAGE, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_FOUR_BARS, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.CAGE, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_FOUR_BARS, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.VISORED_BASCINET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BIG_BREATHES_BOTH, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.VISORED_BASCINET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BIG_BREATHES_BOTH, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.GREAT_HELM, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_BOTH, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.GREAT_HELM, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_BOTH, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.GREAT_HELM_2, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_BOTH, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.GREAT_HELM_2, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_BOTH, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.BLACK_SALLET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_WITH_PEEK, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.BLACK_SALLET, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_WITH_PEEK, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.VISORED_MORION, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_WITH_TOP_PEEK, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.VISORED_MORION, new ArmorStats(2.0, 2.0, 3.0, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_WITH_TOP_PEEK, 0.10, 0.03, 0.01));
 
         // Second to Third tier helmets
-        addFamily(map, KHItems.SALLET_BEVOR, new ArmorStats(2.5, 2.0, 3.5, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.SALLET_BEVOR, new ArmorStats(2.5, 2.0, 3.5, 0, false, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.10, 0.03, 0.01));
 
-        addFamily(map, KHItems.BLACK_SALLET_BEVOR, new ArmorStats(2.5, 2.0, 3.5, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.0));
+        addFamily(map, KHItems.BLACK_SALLET_BEVOR, new ArmorStats(2.5, 2.0, 3.5, 0, false, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.10, 0.03, 0.01));
 
         // Third tier helmets
-        addFamily(map, KHItems.FROGMOUTH, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_V_SHAPE, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.FROGMOUTH, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_V_SHAPE, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.GREAT_ARMET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.GREAT_ARMET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.GREAT_HOUNDSKUL_BASCINET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.GREAT_HOUNDSKUL_BASCINET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.GREAT_ARMET_2, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.GREAT_ARMET_2, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_SINGLE_EYESLIT, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.GREAT_BASCINET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_FULL, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.GREAT_BASCINET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BREATHES_FULL, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.MAXIMILLIAN_HELMET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BIG_BREATHES_BOTH, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.MAXIMILLIAN_HELMET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BIG_BREATHES_BOTH, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.SAVOYARD, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BIG, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.SAVOYARD, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT_BIG, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.CUIRASSIER_HELM, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_FOUR_BARS, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.CUIRASSIER_HELM, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_FOUR_BARS, 0.15, 0.04, 0.02));
 
-        addFamily(map, KHItems.ARAGONESE_SALLET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.15, 0.04, 0.0));
+        addFamily(map, KHItems.ARAGONESE_SALLET, new ArmorStats(3.0, 3.0, 4.0, 0, true, KnightsHeraldry.MOD_ID, VISOR_DOUBLE_EYESLIT, 0.15, 0.04, 0.02));
 
         return map;
     }
@@ -166,7 +166,7 @@ public class ModAttachmentDefinitionsProvider extends DefinitionsProvider.ArmorA
 
         addFamily(map, KHItems.BRIGANDINE_HARNESS, new ArmorStats(0.5, 1.5, 1.0, 0, false, 0.01, 0.03, 0.0));
 
-        addFamily(map, KHItems.PLATE_HARNESS, new ArmorStats(1.0, 1.5, 2.0, 0, true, 0.04, 0.02, 0.0));
+        addFamily(map, KHItems.PLATE_HARNESS, new ArmorStats(1.0, 1.5, 2.0, 0, true, 0.04, 0.02, 0.01));
         return map;
     }
 
@@ -174,7 +174,7 @@ public class ModAttachmentDefinitionsProvider extends DefinitionsProvider.ArmorA
         Map<Supplier<Item>, ArmorStats> map = new HashMap<>();
         addFamily(map, KHItems.BRIGANDINE_CUISSES, new ArmorStats(1.0, 1.0, 3.0, 0, false, 0.01, 0.05, 0.0));
 
-        addFamily(map, KHItems.PLATE_CUISSES, new ArmorStats(2.0, 1.0, 5.0, 0, true, 0.07, 0.03, 0.0));
+        addFamily(map, KHItems.PLATE_CUISSES, new ArmorStats(2.0, 1.0, 5.0, 0, true, 0.07, 0.03, 0.01));
 
         addFamily(map, KHItems.GREAVES, new ArmorStats(0.0, 1.0, 2.0, 0, false, 0.02, 0.01, 0.0));
         return map;

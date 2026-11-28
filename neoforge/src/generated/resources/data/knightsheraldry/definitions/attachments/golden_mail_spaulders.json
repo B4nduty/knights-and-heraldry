@@ -1,5 +1,7 @@
 {
-  "deflectChance": 0.01,
+  "deflectChance": {
+    "SLASHING": 0.01
+  },
   "toughness": 1.0,
   "weight": 1.1
 }

@@ -1,4 +1,7 @@
 {
+  "deflectChance": {
+    "BLUDGEONING": 0.01
+  },
   "rechargeTime": -10,
   "weight": 0.1
 }

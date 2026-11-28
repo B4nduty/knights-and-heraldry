@@ -14,6 +14,8 @@
   "disableStamina": false,
   "getParryWindowTicks": 10,
   "getParryKnockbackStrength": 0.75,
+  "getDeflectStreakDecay": 0.6,
+  "getDeflectStreakResetTicks": 160,
   "getDamageIndicator": false,
   "getVisoredHelmet": true,
   "getVisoredHelmetAlphaCreative": 0.4,

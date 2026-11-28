@@ -7,6 +7,7 @@ import banduty.stoneycore.items.custom.armor.ArmorAttachment;
 import banduty.stoneycore.items.custom.hotiron.QuenchItem;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
@@ -80,8 +81,8 @@ public class KHChestplateAttachment extends Item implements ArmorAttachment, Arm
     }
 
     @Override
-    public boolean canEquip(ItemStack underArmorStack, Player player, ItemStack attachmentStack) {
+    public boolean canEquip(ItemStack underArmorStack, LivingEntity livingEntity, ItemStack attachmentStack) {
         if (!isFinished(attachmentStack)) return false;
-        return ArmorAttachment.super.canEquip(underArmorStack, player, attachmentStack);
+        return ArmorAttachment.super.canEquip(underArmorStack, livingEntity, attachmentStack);
     }
 }

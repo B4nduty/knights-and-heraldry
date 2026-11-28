@@ -1,6 +1,8 @@
 {
   "armor": 0.5,
-  "deflectChance": 0.01,
+  "deflectChance": {
+    "SLASHING": 0.01
+  },
   "rechargeTime": 30,
   "toughness": 0.5,
   "weight": 0.5

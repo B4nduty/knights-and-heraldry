@@ -70,14 +70,14 @@ public class KHCloak extends Item implements ArmorAttachment, ArmorAttachmentRen
     }
 
     @Override
-    public boolean canEquip(ItemStack underArmorStack, Player player, ItemStack attachmentStack) {
+    public boolean canEquip(ItemStack underArmorStack, LivingEntity livingEntity, ItemStack attachmentStack) {
         // A jester hood can't be worn over a hood
         if (armorType == ArmorItem.Type.HELMET) {
             for (ItemStack existing : SCUnderArmor.getArmorAttachments(underArmorStack)) {
                 if (KHHood.isHood(existing)) return false;
             }
         }
-        return ArmorAttachment.super.canEquip(underArmorStack, player, attachmentStack);
+        return ArmorAttachment.super.canEquip(underArmorStack, livingEntity, attachmentStack);
     }
 
     @Override

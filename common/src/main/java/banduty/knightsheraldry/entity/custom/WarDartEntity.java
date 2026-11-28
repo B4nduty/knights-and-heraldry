@@ -5,6 +5,7 @@ import banduty.knightsheraldry.entity.KHEntities;
 import banduty.knightsheraldry.items.KHItems;
 import banduty.stoneycore.combat.damagetype.SCDamageType;
 import banduty.stoneycore.combat.weapon.SCWeaponUtil;
+import banduty.stoneycore.entity.projectile.DamageTypedProjectile;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
@@ -23,8 +24,8 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
 
-public class WarDartEntity extends AbstractArrow {
-    
+public class WarDartEntity extends AbstractArrow implements DamageTypedProjectile {
+
     private static final EntityDataAccessor<Boolean> ID_FOIL =
             SynchedEntityData.defineId(WarDartEntity.class, EntityDataSerializers.BOOLEAN);
 
@@ -133,6 +134,11 @@ public class WarDartEntity extends AbstractArrow {
                 }
             }
         }
+    }
+
+    @Override
+    public SCDamageType getDamageType() {
+        return SCDamageType.PIERCING;
     }
 
     public boolean isFoil() {

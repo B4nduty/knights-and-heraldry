@@ -11,12 +11,25 @@ import net.minecraft.world.entity.EquipmentSlot;
 import java.util.List;
 
 public class KHMobGearProvider extends MobGearDataProvider {
-    private static final List<ResourceLocation> ALLOWED_MOBS = mobs(
+    private static final List<ResourceLocation> ZOMBIES = mobs(
+            EntityType.ZOMBIE,
+            EntityType.HUSK,
+            EntityType.DROWNED,
+            EntityType.ZOMBIE_VILLAGER
+    );
+    private static final List<ResourceLocation> SKELETONS = mobs(
+            EntityType.SKELETON,
+            EntityType.STRAY,
+            EntityType.BOGGED
+    );
+    private static final List<ResourceLocation> ZOMBIES_SKELETONS = mobs(
             EntityType.ZOMBIE,
             EntityType.HUSK,
             EntityType.DROWNED,
             EntityType.ZOMBIE_VILLAGER,
-            EntityType.ZOMBIFIED_PIGLIN
+            EntityType.SKELETON,
+            EntityType.STRAY,
+            EntityType.BOGGED
     );
 
     public KHMobGearProvider(PackOutput packOutput) {
@@ -31,7 +44,7 @@ public class KHMobGearProvider extends MobGearDataProvider {
     }
 
     private void addWeapons() {
-        weapons(ALLOWED_MOBS,
+        weapons(ZOMBIES,
                 KHItems.DAGGER, KHItems.GILDED_DAGGER, KHItems.STILETTO, KHItems.GILDED_STILETTO, KHItems.RAPIER, KHItems.GILDED_RAPIER,
                 KHItems.ESTOC, KHItems.GILDED_ESTOC,
                 KHItems.SWORD, KHItems.GILDED_SWORD, KHItems.V_SWORD,  KHItems.GILDED_V_SWORD,
@@ -60,15 +73,16 @@ public class KHMobGearProvider extends MobGearDataProvider {
     }
 
     private void addBaseArmor() {
-        armorSet(KHItems.QUILTED_COIF, KHItems.GAMBESON, KHItems.GAMBESON_BREECHES, KHItems.GAMBESON_BOOTS, ALLOWED_MOBS);
-        armorSet(KHItems.MAIL_COIF, KHItems.HAUBERK, KHItems.MAIL_BREECHES, KHItems.MAIL_BOOTS, ALLOWED_MOBS);
+        armorSet(KHItems.QUILTED_COIF, KHItems.GAMBESON, KHItems.GAMBESON_BREECHES, KHItems.GAMBESON_BOOTS, SKELETONS);
 
-        armor(EquipmentSlot.CHEST, KHItems.ARMING_DOUBLET, ALLOWED_MOBS);
-        armor(EquipmentSlot.LEGS, KHItems.ARMING_HOSE, ALLOWED_MOBS);
+        armorSet(KHItems.MAIL_COIF, KHItems.HAUBERK, KHItems.MAIL_BREECHES, KHItems.MAIL_BOOTS, ZOMBIES);
+
+        armor(EquipmentSlot.CHEST, KHItems.ARMING_DOUBLET, ZOMBIES_SKELETONS);
+        armor(EquipmentSlot.LEGS, KHItems.ARMING_HOSE, ZOMBIES_SKELETONS);
     }
 
     private void addAttachments() {
-        attachments(EquipmentSlot.HEAD, ALLOWED_MOBS,
+        attachments(EquipmentSlot.HEAD, ZOMBIES_SKELETONS,
                 ArmorFamily.allFamilies(
                         KHItems.BARBUTE,
                         KHItems.BASCINET,
@@ -105,13 +119,11 @@ public class KHMobGearProvider extends MobGearDataProvider {
                 )
         );
 
-        attachments(EquipmentSlot.CHEST, ALLOWED_MOBS,
+        attachments(EquipmentSlot.CHEST, ZOMBIES,
                 ArmorFamily.allFamilies(
                         KHItems.MAIL_SPAULDERS,
-                        KHItems.BRIGANDINE_SPAULDERS,
                         KHItems.PLATE_SPAULDERS,
                         KHItems.PAULDRONS,
-                        KHItems.BRIGANDINE,
                         KHItems.PLATE_CUIRASS,
                         KHItems.MAXIMILLIAN_CUIRASS,
                         KHItems.XIIII_PLATE_CUIRASS,
@@ -120,37 +132,59 @@ public class KHMobGearProvider extends MobGearDataProvider {
                         KHItems.TASSETS,
                         KHItems.LONG_TASSETS,
                         KHItems.GAUNTLET,
-                        KHItems.BRIGANDINE_HARNESS,
                         KHItems.PLATE_HARNESS
                 )
         );
 
-        attachments(EquipmentSlot.CHEST, ALLOWED_MOBS,
+        attachments(EquipmentSlot.CHEST, SKELETONS,
+                ArmorFamily.allFamilies(
+                        KHItems.BRIGANDINE_SPAULDERS,
+                        KHItems.BRIGANDINE,
+                        KHItems.PLACKART,
+                        KHItems.TASSETS,
+                        KHItems.LONG_TASSETS,
+                        KHItems.GAUNTLET,
+                        KHItems.BRIGANDINE_HARNESS
+                )
+        );
+
+        attachments(EquipmentSlot.CHEST, ZOMBIES_SKELETONS,
                 KHItems.AVENTAIL,
                 KHItems.CLOAK, KHItems.TORN_CLOAK
         );
 
-        attachments(EquipmentSlot.LEGS, ALLOWED_MOBS,
+        attachments(EquipmentSlot.LEGS, ZOMBIES,
                 ArmorFamily.allFamilies(
-                        KHItems.BRIGANDINE_CUISSES,
                         KHItems.PLATE_CUISSES,
                         KHItems.GREAVES
                 )
         );
 
-        attachments(EquipmentSlot.FEET, ALLOWED_MOBS,
+        attachments(EquipmentSlot.LEGS, SKELETONS,
+                ArmorFamily.allFamilies(
+                        KHItems.BRIGANDINE_CUISSES,
+                        KHItems.GREAVES
+                )
+        );
+
+        attachments(EquipmentSlot.FEET, ZOMBIES_SKELETONS,
                 ArmorFamily.allFamilies(
                         KHItems.SABATONS
                 )
         );
 
-        attachments(EquipmentSlot.HEAD, ALLOWED_MOBS,
+        attachments(EquipmentSlot.HEAD, ZOMBIES_SKELETONS,
                 KHItems.HOOD, KHItems.TORN_HOOD, KHItems.JESTER_HOOD,
                 KHItems.CHAPERON, KHItems.GILDED_CHAPERON
         );
 
-        attachments(EquipmentSlot.CHEST, ALLOWED_MOBS,
-                KHItems.LEATHER_GLOVES, KHItems.MAIL_GLOVES,
+        attachments(EquipmentSlot.CHEST, ZOMBIES,
+                KHItems.MAIL_GLOVES,
+                KHItems.SURCOAT, KHItems.SURCOAT_SLEEVELESS, KHItems.CIVILIAN_SURCOAT, KHItems.GIORNEA
+        );
+
+        attachments(EquipmentSlot.CHEST, SKELETONS,
+                KHItems.LEATHER_GLOVES,
                 KHItems.SURCOAT, KHItems.SURCOAT_SLEEVELESS, KHItems.CIVILIAN_SURCOAT, KHItems.GIORNEA
         );
     }

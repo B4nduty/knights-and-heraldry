@@ -7,6 +7,7 @@ import banduty.stoneycore.items.custom.armor.ArmorAttachment;
 import banduty.stoneycore.items.custom.armor.underarmor.SCUnderArmor;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
@@ -40,12 +41,12 @@ public class KHChaperon extends Item implements ArmorAttachment, ArmorAttachment
     }
 
     @Override
-    public boolean canEquip(ItemStack underArmorStack, Player player, ItemStack attachmentStack) {
+    public boolean canEquip(ItemStack underArmorStack, LivingEntity livingEntity, ItemStack attachmentStack) {
         // A chaperon can't be worn over a hood.
         for (ItemStack existing : SCUnderArmor.getArmorAttachments(underArmorStack)) {
             if (KHHood.isHood(existing)) return false;
         }
-        return ArmorAttachment.super.canEquip(underArmorStack, player, attachmentStack);
+        return ArmorAttachment.super.canEquip(underArmorStack, livingEntity, attachmentStack);
     }
 
     @Override

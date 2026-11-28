@@ -2,7 +2,7 @@
   "armor": 1.5,
   "deflectChance": {
     "BLUDGEONING": 0.02,
-    "PIERCING": 0.0,
+    "PIERCING": 0.01,
     "SLASHING": 0.04
   },
   "hungerDrainMultiplier": 0.1,

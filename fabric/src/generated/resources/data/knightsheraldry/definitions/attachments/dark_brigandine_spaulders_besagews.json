@@ -2,7 +2,6 @@
   "armor": 1.5,
   "deflectChance": {
     "BLUDGEONING": 0.02,
-    "PIERCING": 0.0,
     "SLASHING": 0.01
   },
   "toughness": 1.5,

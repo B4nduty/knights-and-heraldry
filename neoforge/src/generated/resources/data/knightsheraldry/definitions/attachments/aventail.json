@@ -1,4 +1,8 @@
 {
+  "deflectChance": {
+    "BLUDGEONING": 0.01,
+    "SLASHING": 0.01
+  },
   "toughness": 2.0,
   "weight": 1.5
 }
