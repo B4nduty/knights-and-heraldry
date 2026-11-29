@@ -1,0 +1,28 @@
+{
+  "type": "stoneycore:craftman_anvil_crafting",
+  "hit_times": 10,
+  "ingredients": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "knightsheraldry:plate_spaulders_besagews"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:sand"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:paper"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "knightsheraldry:manuscript_spaulders"
+  }
+}

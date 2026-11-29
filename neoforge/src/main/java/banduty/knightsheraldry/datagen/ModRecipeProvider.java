@@ -2,6 +2,7 @@ package banduty.knightsheraldry.datagen;
 
 import banduty.knightsheraldry.KnightsHeraldry;
 import banduty.knightsheraldry.items.KHItems;
+import banduty.knightsheraldry.items.armor.ArmorFamily;
 import banduty.knightsheraldry.items.armor.ArmorVariant;
 import banduty.stoneycore.datagen.CraftmanAnvilRecipeJsonBuilder;
 import banduty.stoneycore.items.SCItems;
@@ -18,7 +19,10 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 
+import java.util.LinkedHashSet;
+import java.util.Set;
 import java.util.concurrent.CompletableFuture;
+import java.util.function.Supplier;
 
 public class ModRecipeProvider extends RecipeProvider {
     public ModRecipeProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
@@ -763,6 +767,126 @@ public class ModRecipeProvider extends RecipeProvider {
         // Chaperon
         createCraftmanAnvilRecipe(exporter, 3, 1.0f, KHItems.CHAPERON.get(), itemTagWC(ItemTags.WOOL, 5));
         createCraftmanAnvilRecipe(exporter, 3, 1.0f, KHItems.GILDED_CHAPERON.get(), new ItemStack(KHItems.CHAPERON.get()), new ItemStack(Items.GOLD_INGOT));
+
+        // Manuscripts
+        // Weapons
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_DAGGER.get(),
+                KHItems.DAGGER_HEAD.get(), KHItems.DAGGER.get(), KHItems.GILDED_DAGGER.get(),
+                KHItems.STILETTO_HEAD.get(), KHItems.STILETTO.get(), KHItems.GILDED_STILETTO.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_SWORD.get(),
+                KHItems.SWORD_HEAD.get(), KHItems.SWORD.get(), KHItems.GILDED_SWORD.get(),
+                KHItems.V_SWORD.get(), KHItems.GILDED_V_SWORD.get(), KHItems.ARMING_SWORD.get(), KHItems.GILDED_ARMING_SWORD.get(),
+                KHItems.GLAIVE.get(), KHItems.GILDED_GLAIVE.get(), KHItems.CURVED_GLAIVE.get(), KHItems.GILDED_CURVED_GLAIVE.get(),
+                KHItems.BASTARD_SWORD.get(), KHItems.GILDED_BASTARD_SWORD.get(),
+                KHItems.FALCHION_HEAD.get(), KHItems.FALCHION.get(), KHItems.GILDED_FALCHION.get(),
+                KHItems.SCIMITAR.get(), KHItems.GILDED_SCIMITAR.get(),
+                KHItems.RAPIER_HEAD.get(), KHItems.RAPIER.get(), KHItems.GILDED_RAPIER.get(),
+                KHItems.ESTOC.get(), KHItems.GILDED_ESTOC.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_AXE.get(),
+                KHItems.AXE_HEAD.get(), KHItems.AXE.get(), KHItems.GILDED_AXE.get(),
+                KHItems.BROAD_AXE.get(), KHItems.GILDED_BROAD_AXE.get(),
+                KHItems.CROOKED_AXE.get(), KHItems.GILDED_CROOKED_AXE.get(),
+                KHItems.STRAIGHT_CROOKED_AXE.get(), KHItems.GILDED_STRAIGHT_CROOKED_AXE.get(),
+                KHItems.BARDICHE.get(), KHItems.GILDED_BARDICHE.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_HAMMER.get(),
+                KHItems.HAMMER_HEAD.get(), KHItems.HAMMER.get(), KHItems.GILDED_HAMMER.get(),
+                KHItems.WAR_HAMMER.get(), KHItems.GILDED_WAR_HAMMER.get(),
+                KHItems.POLEHAMMER.get(), KHItems.GILDED_POLEHAMMER.get(),
+                KHItems.BEC_DE_CORBIN.get(), KHItems.GILDED_BEC_DE_CORBIN.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_MACE.get(),
+                KHItems.MACE_HEAD.get(), KHItems.MACE.get(), KHItems.GILDED_MACE.get(),
+                KHItems.SPIKED_MACE.get(), KHItems.GILDED_SPIKED_MACE.get(),
+                KHItems.FLAIL.get(), KHItems.GILDED_FLAIL.get(), KHItems.BALL_FLAIL.get(), KHItems.GILDED_BALL_FLAIL.get(),
+                KHItems.MORNING_STAR.get(), KHItems.GILDED_MORNING_STAR.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_HALBERD.get(),
+                KHItems.HALBERD_HEAD.get(), KHItems.HALBERD.get(), KHItems.GILDED_HALBERD.get(),
+                KHItems.POLEAXE.get(), KHItems.GILDED_POLEAXE.get(),
+                KHItems.BILLHOOK_HEAD.get(), KHItems.BILLHOOK.get(), KHItems.GILDED_BILLHOOK.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_LONGSWORD.get(),
+                KHItems.LONGSWORD_HEAD.get(), KHItems.LONGSWORD.get(), KHItems.GILDED_LONGSWORD.get(),
+                KHItems.V_LONGSWORD.get(), KHItems.GILDED_V_LONGSWORD.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_GREATSWORD.get(),
+                KHItems.GREATSWORD_HEAD.get(), KHItems.GREATSWORD.get(), KHItems.GILDED_GREATSWORD.get(),
+                KHItems.CLAYMORE.get(), KHItems.GILDED_CLAYMORE.get(),
+                KHItems.FLAMBERGE.get(), KHItems.GILDED_FLAMBERGE.get(),
+                KHItems.ZWEIHANDER.get(), KHItems.GILDED_ZWEIHANDER.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_SPEAR.get(),
+                KHItems.SPEAR_HEAD.get(), KHItems.SPEAR.get(), KHItems.GILDED_SPEAR.get(),
+                KHItems.LANCE.get(), KHItems.GILDED_LANCE.get(),
+                KHItems.PIKE.get(), KHItems.GILDED_PIKE.get(),
+                KHItems.WARDART.get(), KHItems.GILDED_WARDART.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_PITCHFORK.get(),
+                KHItems.PITCHFORK_HEAD.get(), KHItems.PITCHFORK.get(), KHItems.GILDED_PITCHFORK.get());
+
+        // Shields
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_HEATER_SHIELD.get(),
+                KHItems.HEATER_SHIELD.get(), KHItems.HEATER_SHIELD_REINFORCED.get(), KHItems.GILDED_HEATER_SHIELD_REINFORCED.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BUCKLER.get(),
+                KHItems.BUCKLER.get(), KHItems.GILDED_BUCKLER.get(), KHItems.STUDDED_BUCKLER.get(), KHItems.GILDED_STUDDED_BUCKLER.get());
+
+        // Helmets
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BARBUTE.get(),
+                KHItems.BARBUTE_PIECE.get(), KHItems.BARBUTE, KHItems.VISORED_BARBUTE);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BASCINET.get(),
+                KHItems.BASCINET_PIECE.get(), KHItems.BASCINET, KHItems.VISORED_BASCINET, KHItems.GREAT_BASCINET);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_KETTLE.get(),
+                KHItems.KETTLE_PIECE.get(), KHItems.KETTLE_HELM);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_NASAL.get(),
+                KHItems.NASAL_PIECE.get(), KHItems.NASAL_HELM, KHItems.VIKING_HELM);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BURGONET.get(),
+                KHItems.BURGONET_PIECE.get(), KHItems.BURGONET, KHItems.BURGONET_FALLING_BUFFE, KHItems.SAVOYARD, KHItems.CUIRASSIER_HELM);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_SALLET.get(),
+                KHItems.SALLET_PIECE.get(), KHItems.VISORLESS_SALLET, KHItems.SALLET, KHItems.SALLET_BEVOR,
+                KHItems.ARAGONESE_SALLET, KHItems.BLACK_SALLET, KHItems.BLACK_SALLET_BEVOR);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_MORION.get(),
+                KHItems.MORION_PIECE.get(), KHItems.MORION, KHItems.VISORED_MORION);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_ARMET.get(),
+                KHItems.ARMET_PIECE.get(), KHItems.ARMET, KHItems.ARMET_2, KHItems.GREAT_ARMET, KHItems.GREAT_ARMET_2);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_CAGE.get(),
+                KHItems.CAGE_PIECE.get(), KHItems.CAGE);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_GREAT_HELMET.get(),
+                KHItems.GREAT_HELMET_PIECE.get(), KHItems.GREAT_HELM, KHItems.GREAT_HELM_2, KHItems.HOUNDSKULL, KHItems.GREAT_HOUNDSKUL_BASCINET);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_CLOSE_HELMET.get(),
+                KHItems.CLOSE_HELMET_PIECE.get(), KHItems.CLOSE_HELM);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_FROGMOUTH.get(),
+                KHItems.FROGMOUTH_PIECE.get(), KHItems.FROGMOUTH);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_MAXIMILIAN.get(),
+                KHItems.MAXIMILIAN_PIECE.get(), KHItems.MAXIMILLIAN_HELMET);
+
+        // Helmet
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_VISOR.get(), KHItems.VISOR.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_FALLING_BUFFE.get(), KHItems.FALLING_BUFFE.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BEVOR.get(), KHItems.BEVOR.get());
+
+        // Body armor
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_AVENTAIL.get(), KHItems.AVENTAIL.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_CUIRASS.get(),
+                KHItems.CUIRASS_PIECE.get(), KHItems.BRIGANDINE, KHItems.PLATE_CUIRASS, KHItems.MAXIMILLIAN_CUIRASS,
+                KHItems.XIIII_PLATE_CUIRASS, KHItems.XIIII_PLATE_BREASTPLATE);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_PLACKART.get(), KHItems.PLACKART);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_TASSETS.get(), KHItems.TASSETS, KHItems.LONG_TASSETS);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_RIM_GUARDS.get(), KHItems.RIM_GUARDS.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BESAGEWS.get(), KHItems.BESAGEWS.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_SPAULDERS.get(),
+                KHItems.SPAULDERS_PIECE.get(), KHItems.MAIL_SPAULDERS, KHItems.BRIGANDINE_SPAULDERS, KHItems.PLATE_SPAULDERS, KHItems.PAULDRONS);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_HARNESS.get(),
+                KHItems.HARNESS_PIECE.get(), KHItems.GAUNTLET, KHItems.BRIGANDINE_HARNESS, KHItems.PLATE_HARNESS);
+
+        // Leg armor
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_CUISSES.get(), KHItems.BRIGANDINE_CUISSES, KHItems.PLATE_CUISSES);
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_GREAVES.get(), KHItems.GREAVES);
+
+        // Feet armor
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_SABATONS.get(), KHItems.SABATONS);
+
+        // Barding
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BARDING.get(), KHItems.HORSE_BARDING);
+
+        // Arrows
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_SWALLOWTAIL.get(), KHItems.SWALLOWTAIL_ARROW.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BODKIN.get(), KHItems.BODKIN_ARROW.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_BROADHEAD.get(), KHItems.BROADHEAD_ARROW.get());
+        createManuscriptRecipes(exporter, KHItems.MANUSCRIPT_CLOTH.get(), KHItems.CLOTH_ARROW.get());
     }
 
     private record Unfinished(ItemStack stack) {
@@ -855,6 +979,30 @@ public class ModRecipeProvider extends RecipeProvider {
         if (path.isEmpty()) path = "craftmananvil/" + BuiltInRegistries.ITEM.getKey(output).getPath();
 
         builder.save(exporter, ResourceLocation.fromNamespaceAndPath(KnightsHeraldry.MOD_ID, path));
+    }
+
+    private void createManuscriptRecipes(RecipeOutput exporter, Item manuscript, Object... sources) {
+        String manuscriptName = BuiltInRegistries.ITEM.getKey(manuscript).getPath();
+        Set<Item> seen = new LinkedHashSet<>();
+
+        for (Object source : sources) {
+            if (source instanceof ArmorFamily family) {
+                for (Supplier<Item> variant : family.list()) seen.add(variant.get());
+            } else if (source instanceof Item item) {
+                seen.add(item);
+            } else {
+                throw new IllegalArgumentException("Unsupported manuscript source: " + source);
+            }
+        }
+
+        for (Item item : seen) {
+            String itemName = BuiltInRegistries.ITEM.getKey(item).getPath();
+            Object ingredient = itemName.endsWith("_head") ? finished(new ItemStack(item)) : new ItemStack(item);
+
+            createCraftmanAnvilRecipeIgnited(exporter, 10, 1.0f, manuscript, false,
+                    "craftmananvil/" + manuscriptName + "_from_" + itemName,
+                    ingredient, new ItemStack(Items.SAND), new ItemStack(Items.PAPER));
+        }
     }
 
     private void createWeaponCycle(RecipeOutput exporter, int hitTime, float chance, Item... weapons) {

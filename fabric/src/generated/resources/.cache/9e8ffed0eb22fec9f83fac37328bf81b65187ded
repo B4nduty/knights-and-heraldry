@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-29T18:19:56.86244663	Knights & Heraldry/Weapon Definitions
+// 1.21.1	2026-11-29T18:30:37.009552122	Knights & Heraldry/Weapon Definitions
 52097cb15df30062aea4c9b82359cc212394ae24 data/knightsheraldry/definitions/weapon/arquebus.json
 5e58c7869c54f0e83b6876bb48aa839beaa5cd47 data/knightsheraldry/definitions/weapon/war_hammer.json
 043e61dd105be5df0df47c38284516a5b951719a data/knightsheraldry/definitions/weapon/spiked_mace.json
@@ -62,9 +62,9 @@ c6b5571978fedec0daca12bb7b8ce9360455e2b0 data/knightsheraldry/definitions/weapon
 b62663342b071d498c381e341e202e8f05f11af8 data/knightsheraldry/definitions/weapon/gilded_glaive.json
 9394032440228d07931a10f4a6899ff51e2d07f5 data/knightsheraldry/definitions/weapon/gilded_bardiche.json
 b62663342b071d498c381e341e202e8f05f11af8 data/knightsheraldry/definitions/weapon/glaive.json
-feda7135481046ef22df5dd4170c264c588644d6 data/knightsheraldry/definitions/weapon/gilded_bastard_sword.json
-53a261b10ff11f946c15647396b21109fb6d80a5 data/knightsheraldry/definitions/weapon/gilded_axe.json
 049416bbb4425f7bc532dee03b09137c4eab9702 data/knightsheraldry/definitions/weapon/estoc.json
+53a261b10ff11f946c15647396b21109fb6d80a5 data/knightsheraldry/definitions/weapon/gilded_axe.json
+feda7135481046ef22df5dd4170c264c588644d6 data/knightsheraldry/definitions/weapon/gilded_bastard_sword.json
 058c86e84ac196d83c890be4041029c7c7996b27 data/knightsheraldry/definitions/weapon/stiletto.json
 2743ef779a0d96d1c4d2c2a230f88c294317ba3e data/knightsheraldry/definitions/weapon/gilded_longsword.json
 043e61dd105be5df0df47c38284516a5b951719a data/knightsheraldry/definitions/weapon/gilded_spiked_mace.json
