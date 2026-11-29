@@ -1,0 +1,7 @@
+{
+  "mobs": [
+    "minecraft:zombie_horse",
+    "minecraft:skeleton_horse"
+  ],
+  "slot": "body"
+}

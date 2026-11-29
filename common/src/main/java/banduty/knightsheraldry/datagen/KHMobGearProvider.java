@@ -46,6 +46,7 @@ public class KHMobGearProvider extends MobGearDataProvider {
         addWeapons();
         addBaseArmor();
         addAttachments();
+        addBarding();
         addCavalry();
     }
 
@@ -85,6 +86,10 @@ public class KHMobGearProvider extends MobGearDataProvider {
 
         armor(EquipmentSlot.CHEST, KHItems.ARMING_DOUBLET, ZOMBIES_SKELETONS);
         armor(EquipmentSlot.LEGS, KHItems.ARMING_HOSE, ZOMBIES_SKELETONS);
+    }
+
+    private void addBarding() {
+        armor(EquipmentSlot.BODY, KHItems.HORSE_BARDING, UNDEAD_HORSES);
     }
 
     private void addAttachments() {
