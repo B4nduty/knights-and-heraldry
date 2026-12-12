@@ -1,0 +1,32 @@
+{
+  "values": [
+    "knightsheraldry:sword",
+    "knightsheraldry:gilded_sword",
+    "knightsheraldry:v_sword",
+    "knightsheraldry:gilded_v_sword",
+    "knightsheraldry:arming_sword",
+    "knightsheraldry:gilded_arming_sword",
+    "knightsheraldry:bastard_sword",
+    "knightsheraldry:gilded_bastard_sword",
+    "knightsheraldry:rapier",
+    "knightsheraldry:gilded_rapier",
+    "knightsheraldry:estoc",
+    "knightsheraldry:gilded_estoc",
+    "knightsheraldry:falchion",
+    "knightsheraldry:gilded_falchion",
+    "knightsheraldry:scimitar",
+    "knightsheraldry:gilded_scimitar",
+    "knightsheraldry:longsword",
+    "knightsheraldry:gilded_longsword",
+    "knightsheraldry:v_longsword",
+    "knightsheraldry:gilded_v_longsword",
+    "knightsheraldry:greatsword",
+    "knightsheraldry:gilded_greatsword",
+    "knightsheraldry:claymore",
+    "knightsheraldry:gilded_claymore",
+    "knightsheraldry:flamberge",
+    "knightsheraldry:gilded_flamberge",
+    "knightsheraldry:zweihander",
+    "knightsheraldry:gilded_zweihander"
+  ]
+}

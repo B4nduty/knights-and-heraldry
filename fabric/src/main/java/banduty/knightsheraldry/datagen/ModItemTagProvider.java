@@ -2,6 +2,7 @@ package banduty.knightsheraldry.datagen;
 
 import banduty.knightsheraldry.items.KHItems;
 import banduty.knightsheraldry.items.armor.ArmorVariant;
+import banduty.knightsheraldry.util.itemdata.CompatItemTags;
 import banduty.knightsheraldry.util.itemdata.KHTags;
 import banduty.stoneycore.data.SCTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -184,6 +185,8 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(itemArray(KHItems.BRIGANDINE.list()))
                 .add(itemArray(KHItems.BRIGANDINE_HARNESS.list()))
                 .add(itemArray(KHItems.BRIGANDINE_CUISSES.list()));
+
+        CompatItemTags.combatSkills().forEach((key, items) -> getOrCreateTagBuilder(key).add(itemArray(items)));
     }
 
     private static Item[] itemArray(List<Supplier<Item>> suppliers) {

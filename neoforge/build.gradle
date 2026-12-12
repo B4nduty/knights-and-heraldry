@@ -114,6 +114,8 @@ dependencies {
     implementation "curse.maven:spark-361579:6225208"
 
     implementation "curse.maven:tags-viewer-1119728:5807896"
+
+    compileOnly "curse.maven:combat-skills-n-spellbooks-neo-1867016:10211917"
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
